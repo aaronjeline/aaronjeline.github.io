@@ -1,95 +1,12 @@
 body {
-    background-color: #f3ead3;
-}
-header {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    max-width: 65ch;
-    a {
-        font-size: 20px;
-        font-family: "Roboto", sans-serif;
-        font-weight: 500;
-        text-decoration: underline;
-        font-style: normal;
-        color: inherit;
-    }
-}
-
-div.metadata {
-    max-width: 25ch;
-    margin: auto;
-    p {
-        display: inline;
-    }
-    p.metadata-sep {
-        margin-left: 10px;
-        margin-right: 10px;
-    }
-    p.author,
-    p.date {
-        font-size: 15px;
-    }
-    font-family: "Roboto", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    color: #333;
-}
-
-nav {
-    a {
-        font-style: oblique;
-        text-decoration: underline;
-    }
-}
-
-article {
-    max-width: 75ch;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-h1 {
-    max-width: 25ch;
-    margin-left: auto;
-    margin-right: auto;
-    font-size: 40px;
-    font-family: "Russo One", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    margin-bottom: 0px;
-    padding-bottom: 0px;
-}
-
-h2,
-h3 {
-    font-family: "Roboto", sans-serif;
-    font-weight: 500;
-    font-style: normal;
-}
-
-li {
-    font-size: 20px;
-    color: #333;
-    font-family: "Roboto", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-}
-
-p {
-    font-size: 20px;
-    color: #333;
-    font-family: "Roboto", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-}
-code {
+    margin: 40px auto;
+    max-width: 700px;
+    line-height: 1.6;
     font-size: 18px;
-    font-family: "Anonymous Pro", monospace;
-    font-weight: 400;
-    font-sytle: normal;
+    color: #444;
+    padding 0 10px;
+    font-family: -apple-system, BlinkSystemMacFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
 }
-pre code {
-    padding: 5px;
-    border-radius: 5px;
-}
+h1,h2,h3 { line-height: 1.2 }
+* { background-color: #eeeeee; }
